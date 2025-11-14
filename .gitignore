@@ -1,0 +1,10 @@
+/node_modules
+/solumatch-backend/node_modules
+
+/dist
+/build
+/solumatch-backend/dist
+/solumatch/dist
+
+.env
+.DS_Store
